@@ -1,0 +1,88 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+*{
+    font-family:"Roboto", sans-serif;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+}
+.product{
+    background-color: antiquewhite;
+    border: 1px solid black;
+    margin: 20px;
+    padding: 25px;
+    width: 200px;
+    height: 385px;
+border-radius: 20px;
+
+}
+.product:hover{
+box-shadow: 10px 10px 10px grey;
+}
+.btn{
+       background-color: white;
+    border: 1px solid blue;
+    margin: 5px;
+    width: 200px;
+    height: 25px;
+    border-radius: 10px;
+}
+.btn:hover{
+background-color: blue;
+color: white;
+border: 1px solid white;
+}
+    </style>
+</head>
+<body>
+    <h1>shop</h1>
+    <div class="main">
+        <div class="product">
+            <img src="{% static 'images.jpeg' %}"/>
+            <h3>BMW M4 COMP</h3>
+            <p>1.5 cr</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+        <div class="product">
+            <img src="{% static 'images.jpeg' %}"/>
+            <h3>BMW M4 COMP</h3>
+            <p>1.5 cr</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+        <div class="product">
+            <img src="{% static 'img2.jpeg' %}"/>
+            <h3>CBR FIREBLADE 1000 RRR</h3>
+            <p>30 lakhs</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+        <div class="product">
+            <img src="{% static 'img3.jpg' %}"/>
+            <h3>BMW S1000 RR</h3>
+            <p>30 lakhs</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+        <div class="product">
+            <img src="{% static 'images.jpeg' %}"/>
+            <h3>BMW M4 COMP</h3>
+            <p>1.5 cr</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+        <div class="product">
+            <img src="{% static 'images.jpeg' %}"/>
+            <h3>BMW M4 COMP</h3>
+            <p>1.5 cr</p>
+            <input type="button" class="btn" value="Buy Now"/>
+        </div>
+    </div>
+</body>
+</html>
